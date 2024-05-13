@@ -7,7 +7,7 @@ server-manager-roles: []
 whitelist-manager-roles: []
 whitelist-viewer-roles: []
 ```
-Inside the [] you can place 1 or more role ids e.g. server-manager-roles: [0000000000000] or whitelist-manager-roles: [00000000000, 11111111111]
+Inside the [] you can place 1 or more role ids e.g. `server-manager-roles: [0000000000000]` or `whitelist-manager-roles: [00000000000, 11111111111]`
 
 ## What each permission does
 ### server-manager-roles
